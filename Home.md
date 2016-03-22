@@ -10,5 +10,32 @@ Configuration: 4 cores + 8GB memory
 
 Dependencies
 ```bash
-sudo apt-get install build-essential git liblog4cplus-dev libboost-dev libglew-dev libopenexr-dev libtbb-dev 
+sudo apt-get install build-essential cmake git liblog4cplus-dev libboost-all-dev libglew-dev libopenexr-dev libtbb-dev libghc-zlib-dev doxygen libcunit1-dev libcppunit-dev libglfw-dev freeglut3-dev texlive-full python-dev python-numpy libpython-all-dev
 ```
+
+cd c-blosc
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+
+Build
+```bash
+cd openvdb
+make all -j4 # 4 is the number of cores of your computer
+```
+
+Test
+```bash
+make test
+```
+
+Install
+```bash
+sudo make install
+```
+
+
+
+
