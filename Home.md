@@ -6,7 +6,7 @@ hostname: cvpr
 ```
 Configuration: 4 cores + 8GB memory
 
-### Install
+### Install openvdb
 
 Dependencies
 ```bash
@@ -21,9 +21,9 @@ cd build
 cmake ..
 make
 sudo make install
-```bash
+```
 
-Build
+Build openvdb
 ```bash
 cd openvdb
 make all -j4 # 4 is the number of cores of your computer
