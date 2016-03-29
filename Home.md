@@ -43,8 +43,8 @@ sudo make install
 ```
 
 ### Install HumanReconstruction
+```bash
 cd HumanReconstruction
 cmake .
 make
-
-
+```
