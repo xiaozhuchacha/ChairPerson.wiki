@@ -25,6 +25,8 @@ year = {2016}}
 
 You can use the pre-configured code in a virtual machine provided below, or compile from the source.
 
+Unless otherwise stated, the default operating system is Ubuntu 14.04.
+
 ## 1. Use Virtual Machine
 
 The virtual machine file can be open by VMWare Workstation (tested), or VirtualBox (untested).
@@ -42,9 +44,10 @@ Configuration: 4 cores + 8GB memory
 
 Dependencies
 ```bash
-sudo apt-get install build-essential cmake git liblog4cplus-dev libboost-all-dev libglew-dev 
-libopenexr-dev libtbb-dev libghc-zlib-dev doxygen libcunit1-dev libcppunit-dev libglfw-dev 
-freeglut3-dev texlive-full python-dev python-numpy libpython-all-dev
+sudo apt-get install build-essential cmake git liblog4cplus-dev libboost-all-dev
+libglew-dev libopenexr-dev libtbb-dev libghc-zlib-dev doxygen libcunit1-dev 
+libcppunit-dev libglfw-dev freeglut3-dev texlive-full python-dev python-numpy 
+python-matplotlib libpython-all-dev
 ```
 
 Compile c-blosc
@@ -73,7 +76,23 @@ Install
 sudo make install
 ```
 
-### 2.2 Install and Run HumanReconstruction
+### 2.2 Collect Kinect Skeleton Data (Require Windows 8.1/10 Machine)
+Download and collect skeleton using "Kinect v2 Skeleton Recorder" from
+http://www.stat.ucla.edu/~yixinzhu/projects/cvpr15_tool/codedata.html
+
+### 2.3 Convert Skeleton Data to Poly Format
+Copy the needed skeleton text files from the previous step to "Txt2Poly" folder.
+
+If there's only one file, rename the text file to "skeleton.txt", and run
+```bash
+python Convert_Skeleton_Data.py -i 'skeleton.txt' -s 1
+```
+where "i" is the input filename, -s is the plot flag (1 means it will plot the skeleton after computations).
+
+If there're multiple files, please use Convert_Skeleton_Data_All.py with additional parameter "-r" to specify the range.
+
+### 2.4 Install and Run HumanReconstruction
+
 ```bash
 cd HumanReconstruction
 cmake .
