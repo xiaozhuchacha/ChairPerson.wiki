@@ -41,9 +41,10 @@ Install
 sudo make install
 ```
 
-### Install HumanReconstruction
+### Install and Run HumanReconstruction
 ```bash
 cd HumanReconstruction
 cmake .
 make
+./HumanReconstruction
 ```
