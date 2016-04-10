@@ -25,7 +25,7 @@ year = {2016}}
 
 You can use the pre-configured code in a virtual machine provided below, or compile from the source.
 
-## Use Virtual Machine
+## 1. Use Virtual Machine
 
 The virtual machine file can be open by VMWare Workstation (tested), or VirtualBox (untested).
 
@@ -36,9 +36,9 @@ hostname: cvpr
 ```
 Configuration: 4 cores + 8GB memory
 
-## Compile from Source
+## 2. Compile from Source
 
-### Install openvdb
+### 2.1 Install openvdb
 
 Dependencies
 ```bash
@@ -73,7 +73,7 @@ Install
 sudo make install
 ```
 
-### Install and Run HumanReconstruction
+### 2.2 Install and Run HumanReconstruction
 ```bash
 cd HumanReconstruction
 cmake .
