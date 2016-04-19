@@ -15,11 +15,13 @@ all copies or substantial portions of the Software.
 
 If the code is used in an article, the following publication shall be cited:
 
-@InProceedings{CVPR16_Chair,
-author = {Yixin Zhu, Chenfanfu Jiang, Yibiao Zhao, Demetri Terzopoulos and Song-Chun Zhu},
-title = {Inferring Forces and Learning Human Utilities From Videos},
-booktitle = {IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
-year = {2016}}
+```bash
+@InProceedings{cvpr2016chair,
+    author = {Zhu, Yixin and Jiang, Chenfanfu and Zhao, Yibiao and Terzopoulos, Demetri and Zhu, Song-Chun},
+    title = {Inferring Forces and Learning Human Utilities From Videos},
+    booktitle = {IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
+    year = {2016}}
+```
 
 # Usage
 
@@ -31,7 +33,10 @@ If you have a problem on the code provided in this repo, please use the issue tr
 
 ## 1. Use Virtual Machine
 
-The virtual machine file can be open by VMWare Workstation (tested), or VirtualBox (untested).
+The virtual machine file can be open by VMWare Workstation (tested), or VirtualBox (untested). The code is stored in folder
+```bash
+~\Development\ChairPerson
+```
 
 [VirtualMachine](https://onedrive.live.com/redir?resid=E8CE68B8B04904CA!4830&authkey=!APx-cHUobkrN9x4&ithint=file%2czip). File size before unzip is 6.3GB, and 14.2GB after unzip.
 
