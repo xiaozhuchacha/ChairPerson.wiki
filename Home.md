@@ -130,7 +130,7 @@ Paramaters
 -human meat_cooked.obj # reconstructed human
 -chair_cook chair_ls.dat # pre-computed levelset of scene
 -human_cook human_ls.dat # pre-computed levelset of human
--chair_pointcloud chair_pc.obj
+-chair_pointcloud chair_pc.obj # an output point cloud file representing the scene (just for visualization purposes)
 -max_dt 1e-3
 -solver_tolerance 1e-2
 -scale_E 150
