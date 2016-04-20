@@ -151,3 +151,16 @@ Paramaters
 -cook_levelset # whether to re-compute level-set
 ```
 
+### 2.6 Parsing FEM simulation results and visualization
+Dependency
+```bash
+sudo apt-get install python-colorama
+```
+
+Parsing and visualization
+```bash
+python Parse_Force.py -i 'output/ply/69.ply' -v -p
+```
+The results will be dumped into 'output/force' folder. A ply file colored with force data is also produced.
+
+![FEM Sim Result](https://dl.dropboxusercontent.com/u/50089104/github_wiki/fem_sim.png)
