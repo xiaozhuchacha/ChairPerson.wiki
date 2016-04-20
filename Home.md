@@ -126,29 +126,29 @@ bash run.sh
 
 Paramaters
 ```bash
--chair chair_cooked.obj # watertight scene
--human meat_cooked.obj # reconstructed human
--chair_cook chair_ls.dat # pre-computed levelset of scene
--human_cook human_ls.dat # pre-computed levelset of human
--chair_pointcloud chair_pc.obj # an output point cloud file representing the scene (just for visualization purposes)
--max_dt 1e-3
--solver_tolerance 1e-2
--scale_E 150
--collision_res 450
--bcc_volume_res 300
--bcc_dx 0.03
--friction_up_mid_interface 0.64
--friction_mid_bot_interface 0.07
--friction_up 0
--friction_mid 1e-3
--friction_bot 1e-3
--fps 12
+-chair chair_cooked.obj # Input: watertight scene
+-human meat_cooked.obj # Input: reconstructed human
+-chair_cook chair_ls.dat # Input/Output: pre-computed levelset of scene
+-human_cook human_ls.dat # Input/Output: pre-computed levelset of human
+-chair_pointcloud chair_pc.obj # Output: point cloud of the scene volume.
+-max_dt 1e-3 # maximum simulation time step (should work for most cases unless scene is too noisy).
+-solver_tolerance 1e-2 # implicit solver tolerance (don't change).
+-scale_E 150 # Youngs modulus. Controls the stiffness of the human tissue.
+-collision_res 450 # Collision scene resolution. This is the resolution of the collision object level set. Increase to capture small features or large scenes.
+-bcc_volume_res 300 # The resolution of the human BCC tetrahedron mesh.
+-bcc_dx 0.03  # The spacing of the human BCC tetrahedron mesh.
+-friction_up_mid_interface 0.64 # interface of large and medium y.
+-friction_mid_bot_interface 0.07 # interface of medium and small y.
+-friction_up 0 # friction for large y. 
+-friction_mid 1e-3 # friction for medium y.
+-friction_bot 1e-3 # friction for small y.
+-fps 12 # frames per second
 -o output # output folder
--last_frame 120 # number of frames
--drag 50
+-last_frame 120 # total number of frames
+-drag 50 # damping coefficient
 -tx 0 -ty 3 -tz 0 # translation vector
 -R11 1 -R12 0 -R13 0 -R21 0 -R22 1 -R23 0 -R31 0 -R32 0 -R33 1 # rotation matrix
--cook_levelset # whether to re-compute level-set
+-cook_levelset # whether to re-compute level-set (needed if the .dat files don't exist)
 ```
 
 ### 2.6 Parsing FEM simulation results and visualization
