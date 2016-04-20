@@ -37,6 +37,7 @@ The virtual machine file can be open by VMWare Workstation (tested), or VirtualB
 ```bash
 ~\Development\ChairPerson
 ```
+[VirtualMachine v0.2](https://onedrive.live.com/redir?resid=E8CE68B8B04904CA!4834&authkey=!AJmTOdQQ5oKbeVg&ithint=file%2czip). Include human reconstruction and FEM simulation code. File size before unzip is ~8GB, and ~16GB after unzip.
 
 [VirtualMachine v0.1](https://onedrive.live.com/redir?resid=E8CE68B8B04904CA!4830&authkey=!APx-cHUobkrN9x4&ithint=file%2czip). Only has human reconstruction code. File size before unzip is ~7GB, and ~15GB after unzip.
 
