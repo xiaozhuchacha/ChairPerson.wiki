@@ -29,7 +29,7 @@ You can use the pre-configured code in a virtual machine provided below, or comp
 
 Unless otherwise stated, the default operating system is Ubuntu 14.04.
 
-If you have a problem on the code provided in this repo, please use the issue tracker instead of sending authors emails. For questions regarding the paper, you can reach out to the authors: Yixin Zhu (yixin.zhu@ucla.edu) and Chenfanfu Jiang (cffjiang@cs.ucla.edu).
+If you have any problems on the code provided in this repo, please use the issue tracker instead of sending authors emails. For questions regarding the paper, you can reach out to the authors: Yixin Zhu (yixin.zhu@ucla.edu) and Chenfanfu Jiang (cffjiang@cs.ucla.edu).
 
 ## 1. Use Virtual Machine
 
@@ -38,7 +38,7 @@ The virtual machine file can be open by VMWare Workstation (tested), or VirtualB
 ~\Development\ChairPerson
 ```
 
-[VirtualMachine](https://onedrive.live.com/redir?resid=E8CE68B8B04904CA!4830&authkey=!APx-cHUobkrN9x4&ithint=file%2czip). File size before unzip is 6.3GB, and 14.2GB after unzip.
+[VirtualMachine v0.1](https://onedrive.live.com/redir?resid=E8CE68B8B04904CA!4830&authkey=!APx-cHUobkrN9x4&ithint=file%2czip). Only has human reconstruction code. File size before unzip is ~7GB, and ~15GB after unzip.
 
 ```bash
 username: chair
