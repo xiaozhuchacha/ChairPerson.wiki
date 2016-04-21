@@ -122,6 +122,7 @@ sudo apt-get install gcc-4.9
 
 Run the example
 ```bash
+cd FEMSim
 bash run.sh
 ```
 
@@ -160,6 +161,7 @@ sudo apt-get install python-colorama
 
 Parsing and visualization
 ```bash
+cd FEMSim
 python Parse_Force.py -i 'output/ply/69.ply' -v -p
 ```
 The results will be dumped into 'output/force' folder. A ply file colored with force data is also produced.
