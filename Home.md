@@ -23,6 +23,8 @@ If the code is used in an article, the following publication shall be cited:
     year = {2016}}
 ```
 
+Project website: http://www.stat.ucla.edu/~yixinzhu/projects/cvpr16_chair/
+
 # Usage
 
 You can use the pre-configured code in a virtual machine provided below, or compile from the source.
