@@ -23,7 +23,7 @@ If the code is used in an article, the following publication shall be cited:
     year = {2016}}
 ```
 
-Project website: http://www.stat.ucla.edu/~yixinzhu/projects/cvpr16_chair/
+Project website: http://www.yzhu.io/projects/cvpr16_chair/index.html
 
 # Usage
 
@@ -90,7 +90,7 @@ sudo make install
 
 ### 2.2 Collect Kinect Skeleton Data (Require Windows 8.1/10 Machine)
 Download and collect skeleton using "Kinect v2 Skeleton Recorder" from
-http://www.stat.ucla.edu/~yixinzhu/projects/cvpr15_tool/codedata.html
+https://github.com/xiaozhuchacha/Kinect2Toolbox
 
 ### 2.3 Convert Skeleton Data to Poly Format
 Copy the needed skeleton text files from the previous step to "Txt2Poly" folder.
