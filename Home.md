@@ -168,4 +168,4 @@ python Parse_Force.py -i 'output/ply/69.ply' -v -p
 ```
 The results will be dumped into 'output/force' folder. A ply file colored with force data is also produced.
 
-![FEM Sim Result](https://dl.dropboxusercontent.com/u/50089104/github_wiki/fem_sim.png)
+![FEM Sim Result](https://www.dropbox.com/s/lm6co2cxlv0a9v8/fem_sim.png)
